@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         
       - name: Install Scala
-        uses: guardian/setup-scala@c9f10cca1674ecb2ae7ee739786ef9f0cdb9d07c # v2.0.0
+        uses: guardian/setup-scala@a56ffbd38d33f7a8afb995c8f43c5e0d0b9e06fa # v2.0.2
       
       - name: Submit dependencies
         id: submit
